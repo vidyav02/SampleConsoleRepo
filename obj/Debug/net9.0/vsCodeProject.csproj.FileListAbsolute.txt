@@ -1,0 +1,14 @@
+C:\Users\VIDYAV02\source\repos\vsCodeProject\bin\Debug\net9.0\vsCodeProject.exe
+C:\Users\VIDYAV02\source\repos\vsCodeProject\bin\Debug\net9.0\vsCodeProject.deps.json
+C:\Users\VIDYAV02\source\repos\vsCodeProject\bin\Debug\net9.0\vsCodeProject.runtimeconfig.json
+C:\Users\VIDYAV02\source\repos\vsCodeProject\bin\Debug\net9.0\vsCodeProject.dll
+C:\Users\VIDYAV02\source\repos\vsCodeProject\bin\Debug\net9.0\vsCodeProject.pdb
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\vsCodeProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\vsCodeProject.AssemblyInfoInputs.cache
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\vsCodeProject.AssemblyInfo.cs
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\vsCodeProject.csproj.CoreCompileInputs.cache
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\vsCodeProject.dll
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\refint\vsCodeProject.dll
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\vsCodeProject.pdb
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\vsCodeProject.genruntimeconfig.cache
+C:\Users\VIDYAV02\source\repos\vsCodeProject\obj\Debug\net9.0\ref\vsCodeProject.dll
